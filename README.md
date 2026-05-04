@@ -56,4 +56,4 @@ streamlit run app_streamlit.py
 
 ## Live demo
 
-Live app: https://astradb-cloud-rag.streamlit.app
+Live app: https://astradb-cloud-rag-harshgarg.streamlit.app
